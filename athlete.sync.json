@@ -1,0 +1,15 @@
+{
+  "slug": "ChenMK",
+  "name": "陈茂可",
+  "englishName": "ChenMK",
+  "wcaId": "2025CHEM07",
+  "ccsId": "8700000000000003605",
+  "ccaId": "33597",
+  "oneId": "13341",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
