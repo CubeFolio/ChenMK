@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-16T14:17:16.298Z",
+  "checkedAt": "2026-12-17T14:16:34.179Z",
   "profile": {
     "name": "陈茂可",
     "englishName": "ChenMK",
@@ -933,14 +933,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
