@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-22T14:18:50.089Z",
+  "checkedAt": "2026-12-23T14:20:04.616Z",
   "profile": {
     "name": "陈茂可",
     "englishName": "ChenMK",
@@ -678,7 +678,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "131",
