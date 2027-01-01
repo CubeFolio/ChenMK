@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-31T20:38:03.710Z",
+  "checkedAt": "2027-01-01T00:52:28.655Z",
   "profile": {
     "name": "陈茂可",
     "englishName": "ChenMK",
@@ -691,7 +691,7 @@
     ],
     "calendar": {
       "refreshedMonth": "2027-01",
-      "refreshedAt": "2026-12-31T20:38:03.710Z",
+      "refreshedAt": "2027-01-01T00:52:28.655Z",
       "upcoming": [
         {
           "id": "243",
@@ -909,14 +909,6 @@
     "message": "已自动同步 6 场共 13 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
   "notices": [
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
